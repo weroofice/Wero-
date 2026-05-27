@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WERO</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html,body{
+    width:100%;
+    min-height:100%;
+}
+
+/* FOND ANIMÉ */
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px 20px;
+    overflow-x:hidden;
+
+    animation:backgroundChange 20s infinite alternate;
+    transition:background 1s ease;
+}
+
+/* CHANGEMENT DES COULEURS */
+@keyframes backgroundChange{
+
+    0%{
+        background:linear-gradient(135deg,#ff2f92,#ff5ca8);
+    }
+
+    25%{
+        background:linear-gradient(135deg,#7f7fd5,#b06ab3);
+    }
+
+    50%{
+        background:linear-gradient(135deg,#36d1dc,#5b86e5);
+    }
+
+    75%{
+        background:linear-gradient(135deg,#2193b0,#6dd5ed);
+    }
+
+    100%{
+        background:linear-gradient(135deg,#ff5f6d,#ffc371);
+    }
+}
+
+/* CONTENEUR PRINCIPAL */
+.container{
+
+    width:100%;
+    max-width:700px;
+
+    text-align:center;
+    color:white;
+
+    padding:40px 30px;
+
+    backdrop-filter:blur(3px);
+}
+
+/* MAIN */
+.emoji{
+    font-size:40px;
+    margin-bottom:20px;
+
+    display:inline-block;
+    animation:wave 1.5s infinite;
+}
+
+/* ANIMATION MAIN */
+@keyframes wave{
+
+    0%{ transform:rotate(0deg); }
+
+    25%{ transform:rotate(20deg); }
+
+    50%{ transform:rotate(0deg); }
+
+    75%{ transform:rotate(-10deg); }
+
+    100%{ transform:rotate(0deg); }
+}
+
+h1{
+    font-size:48px;
+    margin-bottom:15px;
+    font-weight:700;
+}
+
+h2{
+    font-size:70px;
+    margin-bottom:35px;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+/* IMAGE */
+.image-box{
+
+    width:320px;
+    margin:auto;
+
+    background:white;
+
+    padding:18px;
+
+    border-radius:18px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,0.25);
+}
+
+.image-box img{
+    width:100%;
+    display:block;
+    border-radius:12px;
+}
+
+/* TEXTE */
+.text{
+
+    margin-top:35px;
+
+    line-height:1.9;
+
+    font-size:22px;
+
+    font-weight:600;
+
+    text-shadow:0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* BOUTON */
+.btn{
+    margin-top:45px;
+}
+
+.btn button{
+
+    background:#f5a623;
+
+    border:none;
+
+    padding:18px 50px;
+
+    border-radius:12px;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.25);
+}
+
+.btn button:hover{
+
+    transform:scale(1.08);
+
+    background:#ffbe3d;
+}
+
+/* FOOTER */
+.footer{
+
+    margin-top:50px;
+
+    font-size:16px;
+
+    opacity:0.95;
+}
+
+/* TABLETTE */
+@media(max-width:900px){
+
+    .container{
+        max-width:550px;
+    }
+
+    h1{
+        font-size:38px;
+    }
+
+    h2{
+        font-size:55px;
+    }
+
+    .text{
+        font-size:18px;
+    }
+
+    .image-box{
+        width:260px;
+    }
+}
+
+/* MOBILE */
+@media(max-width:600px){
+
+    body{
+        padding:20px 15px;
+    }
+
+    .container{
+        padding:20px 10px;
+    }
+
+    .emoji{
+        font-size:30px;
+    }
+
+    h1{
+        font-size:28px;
+    }
+
+    h2{
+        font-size:40px;
+    }
+
+    .image-box{
+        width:210px;
+        padding:12px;
+    }
+
+    .text{
+        font-size:15px;
+        line-height:1.7;
+    }
+
+    .btn{
+        margin-top:30px;
+    }
+
+    .btn button{
+
+        width:160px;
+
+        padding:14px 20px;
+
+        font-size:18px;
+    }
+
+    .footer{
+        font-size:13px;
+        margin-top:35px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="emoji">👋</div>
+
+    <h1>Bienvenue ! CHEZ</h1>
+
+    <h2>WERO</h2>
+
+    <!-- IMAGE -->
+    <div class="image-box">
+
+        <!-- IMAGE LOCALE -->
+        <img src="p.jpg" alt="WERO">
+
+    </div>
+
+    <!-- TEXTE -->
+    <div class="text">
+
+        <p>
+            VOS paiements instantanés entrent dans une nouvelle ère :
+            Paylib passe le relais à Wero pour conquérir l’Europe.
+        </p>
+
+        <br>
+
+        <p>
+            Wero, c’est la solution de paiement mobile instantané qui vous permet
+            d’envoyer et de recevoir de l’argent en moins de 10 secondes,
+            directement de compte à compte.
+        </p>
+
+        <br>
+
+        <p>
+            Utilisez-la depuis votre application bancaire
+            ou via l’application Wero.
+        </p>
+
+    </div>
+
+    <!-- BOUTON -->
+    <div class="btn">
+     <button onclick="window.location.href='WERO-formulaire.html'">
+  Début
+</button>
+    </div>
+
+    <!-- FOOTER -->
+
+
+</div>
+
+</body>
+</html>

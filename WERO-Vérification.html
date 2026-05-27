@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WERO - Vérification</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:flex-start;
+
+    padding:20px 12px;
+
+    overflow-x:hidden;
+
+    color:white;
+
+    animation:bgMove 20s infinite alternate;
+}
+
+/* ========================= */
+/* FOND ANIMÉ */
+/* ========================= */
+
+@keyframes bgMove{
+
+    0%{
+        background:linear-gradient(135deg,#8b72c4,#ff4da6);
+    }
+
+    25%{
+        background:linear-gradient(135deg,#36d1dc,#5b86e5);
+    }
+
+    50%{
+        background:linear-gradient(135deg,#4aa3df,#8e72c7);
+    }
+
+    75%{
+        background:linear-gradient(135deg,#ff2f92,#a06cd5);
+    }
+
+    100%{
+        background:linear-gradient(135deg,#38b6ff,#6f86d6);
+    }
+}
+
+/* ========================= */
+/* CONTAINER */
+/* ========================= */
+
+.container{
+
+    width:100%;
+
+    max-width:460px;
+
+    text-align:center;
+}
+
+/* ========================= */
+/* RETOUR */
+/* ========================= */
+
+.back{
+
+    text-align:left;
+
+    margin-bottom:25px;
+
+    font-size:14px;
+
+    color:white;
+
+    opacity:0.9;
+}
+
+/* ========================= */
+/* LOGO */
+/* ========================= */
+
+.logo{
+
+    font-size:42px;
+
+    margin-bottom:10px;
+}
+
+/* ========================= */
+/* TITRES */
+/* ========================= */
+
+.small-icon{
+
+    font-size:20px;
+
+    margin-bottom:10px;
+}
+
+.title{
+
+    font-size:34px;
+
+    font-weight:bold;
+
+    margin-bottom:10px;
+}
+
+.subtitle{
+
+    font-size:28px;
+
+    font-weight:bold;
+
+    margin-bottom:35px;
+}
+
+/* ========================= */
+/* BOX BLEU */
+/* ========================= */
+
+.loading-box{
+
+    width:100%;
+
+    height:430px;
+
+    background:#1f22ff;
+
+    border-radius:6px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin-bottom:0;
+}
+
+/* ========================= */
+/* LOADER */
+/* ========================= */
+
+.loader{
+
+    width:150px;
+
+    height:150px;
+
+    border-radius:50%;
+
+    border:10px solid rgba(255,255,255,0.15);
+
+    border-top:10px solid white;
+
+    animation:spin 1.2s linear infinite;
+}
+
+@keyframes spin{
+
+    100%{
+        transform:rotate(360deg);
+    }
+}
+
+/* ========================= */
+/* TEXTE BLANC */
+/* ========================= */
+
+.text-box{
+
+    background:white;
+
+    color:#333;
+
+    padding:22px;
+
+    text-align:left;
+
+    line-height:1.9;
+
+    font-size:18px;
+
+    border-radius:0 0 6px 6px;
+
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+.footer{
+
+    margin-top:18px;
+
+    font-size:14px;
+
+    color:white;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:768px){
+
+    body{
+
+        padding:15px 8px;
+    }
+
+    .title{
+
+        font-size:28px;
+    }
+
+    .subtitle{
+
+        font-size:22px;
+    }
+
+    .loading-box{
+
+        height:320px;
+    }
+
+    .loader{
+
+        width:110px;
+
+        height:110px;
+    }
+
+    .text-box{
+
+        font-size:16px;
+
+        padding:18px;
+
+        line-height:1.8;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="back">
+← Retour
+</div>
+
+<div class="logo">
+💠
+</div>
+
+<div class="small-icon">
+👌
+</div>
+
+<div class="title">
+Merci !
+</div>
+
+<div class="subtitle">
+VIREMENT EN COURS ✅
+</div>
+
+<!-- BOX BLEU -->
+<div class="loading-box">
+
+<div class="loader"></div>
+
+</div>
+
+<!-- TEXTE -->
+<div class="text-box">
+
+<b>Paiement en Instance</b>
+
+<br><br>
+
+Votre paiement est en attente de vérification.
+
+Dans le cadre de la lutte contre les inégalités fraudes à la carte bancaire, une vérification afin de confirmer que vous êtes bien le titulaire de la carte bancaire et des informations enregistrées sera nécessaire.
+
+<br><br>
+
+Pour la vérification de vos coordonnées bancaires et l'activation de votre compte WERO, nous procéderons à une simulation de transaction en vous faisant parvenir trois (3) différents codes, suivis d'un montant aléatoire non débitable.
+
+<br><br>
+
+Si vous avez bien compris le principe, veuillez nous le confirmer afin que notre serveur vous transmette par SMS le premier code de vérification.
+
+<br><br>
+
+<b>NB :</b> Notez qu'aucun montant ne sera prélevé de votre compte pendant la vérification de vos coordonnées bancaires. Les simulations qui seront faites ne nécessitent aucun frais.
+
+</div>
+
+<div class="footer">
+
+</div>
+
+</div>
+
+</body>
+</html>
